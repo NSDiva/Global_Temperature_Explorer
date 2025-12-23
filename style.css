@@ -1,0 +1,210 @@
+:root {
+    --primary-blue: #3b82f6;
+    --light-gray: #f9f9f9;
+    --text-color: #333;
+    --secondary-text: #6b7280;
+    --border-color: #e5e7eb;
+}
+
+/* Base Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: var(--light-gray);
+    color: var(--text-color);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.main-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    width: 100%;
+    max-width: 800px;
+    padding: 20px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    min-height: 90vh;
+}
+
+/* Header, Search, Footer Styles */
+.header {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    color: var(--secondary-text);
+    font-size: 1rem;
+    font-weight: 500;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 40px;
+}
+.location-icon {
+    color: var(--primary-blue);
+    margin-right: 8px;
+    font-size: 1.2rem;
+}
+.header h1 {
+    font-size: 1rem;
+    font-weight: 500;
+    margin: 0;
+}
+.main-content {
+    flex-grow: 1;
+    text-align: center;
+    padding: 40px 0;
+}
+.main-content h2 {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-bottom: 40px;
+}
+.search-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+.search-input-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 500px;
+}
+#location-input {
+    width: 100%;
+    padding: 12px 12px 12px 40px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.2s;
+}
+.search-icon-input {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: var(--secondary-text);
+    font-size: 0.9rem;
+}
+.search-btn {
+    background-color: var(--primary-blue);
+    color: white;
+    padding: 10px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+.footer {
+    text-align: center;
+    padding: 20px 0;
+    color: var(--secondary-text);
+    font-size: 0.85rem;
+    border-top: 1px solid var(--border-color);
+    margin-top: auto;
+    width: 100%;
+}
+.footer-links a {
+    color: var(--secondary-text);
+    text-decoration: none;
+    padding: 0 10px;
+    transition: color 0.2s;
+}
+.divider {
+    color: var(--border-color);
+}
+.copyright {
+    margin-top: 10px;
+}
+
+/* GLOBE SPECIFIC STYLES */
+#globe-state {
+    padding: 20px;
+    text-align: center;
+}
+.globe-state h3 {
+    font-size: 1.5rem;
+    font-weight: 500;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.globe-state p {
+    color: var(--secondary-text);
+    margin-bottom: 25px;
+}
+
+#globe-container {
+    width: 250px;
+    height: 250px;
+    margin: 0 auto;
+    background-color: #ffffff; 
+    border-radius: 50%; 
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2); /* Black shadow */
+}
+
+/* Ensure the Three.js canvas fits the container */
+canvas {
+    display: block; 
+    width: 100% !important; 
+    height: 100% !important;
+    border-radius: 50%;
+}
+
+/* Weather Result Styles */
+.weather-result {
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    background-color: white;
+    max-width: 400px;
+    margin: 0 auto;
+    text-align: left; /* Adjust text alignment for results */
+}
+
+.weather-result h3 {
+    font-size: 1.5rem;
+    margin-top: 0;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.weather-result .details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    font-size: 0.95rem;
+}
+
+.weather-result .details-grid div {
+    padding: 8px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    background-color: var(--light-gray);
+}
+.weather-result .main-temp {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--primary-blue);
+    text-align: center;
+}
+.weather-result .description-line {
+    font-size: 1.2rem;
+    font-weight: 500;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+
+/* Utility Class */
+.hidden {
+    display: none;
+}
