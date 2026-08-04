@@ -95,7 +95,7 @@ function getWeather(city) {
     weatherResultDiv.classList.remove('hidden');
     weatherResultDiv.innerHTML = '<p style="text-align: center;">Loading weather data...</p>';
 
-    fetch(`http://api.weatherstack.com/current?access_key=${API_KEY}&query=${city}`)
+    fetch(`/api/weather?query=${city}`)
         .then(response => response.json())
         .then(data => {
             console.log(data);
