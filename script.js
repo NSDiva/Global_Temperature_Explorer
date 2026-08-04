@@ -1,7 +1,6 @@
 // Import the necessary components from the Three.js library
 import * as THREE from 'https://unpkg.com/three@0.160.0/build/three.module.js';
 
-const API_KEY = '30012f79b9ee9d503b44f9f6e04c0521'; // Weatherstack API Key
 const globeContainer = document.getElementById('globe-container');
 const locationInput = document.getElementById('location-input');
 const searchButton = document.getElementById('search-button');
