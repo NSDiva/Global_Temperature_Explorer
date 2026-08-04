@@ -1,5 +1,7 @@
 # Global Temperature Explorer 🌍🌡️
 
+**🔗 [Live Demo: Click here to view the deployed project](https://global-temperature-explorer.vercel.app/)**
+
 A web-based interactive tool for visualizing and exploring global temperature data. This project provides a user-friendly interface to track temperature trends across different regions.
 
 ## 📖 Overview
